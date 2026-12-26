@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="108dp" android:height="108dp"
+            android:viewportWidth="108" android:viewportHeight="108">
+            <group android:name="globe_clip">
+            <clip-path android:pathData="M0,0H108V70H0Z" />
+            <group android:name="globe" android:translateY="30">
+                <path android:fillColor="@color/lemon" android:pathData="M36,44a18,18 0 1,0 36,0a18,18 0 1,0 -36,0" />
+                <group>
+                    <clip-path android:pathData="M37,44a17,17 0 1,0 34,0a17,17 0 1,0 -34,0" />
+                    <path android:strokeColor="@color/petrol_800" android:strokeWidth="2.2" android:pathData="M54,26a8,18 0 1,0 0,36a8,18 0 1,0 0,-36" />
+                    <path android:strokeColor="@color/petrol_800" android:strokeWidth="2.2" android:pathData="M36,44H72" />
+                    <path android:strokeColor="@color/petrol_800" android:strokeWidth="2.2" android:pathData="M39,35Q54,39.5 69,35" />
+                </group>
+                <group android:name="pin" android:pivotX="63.5" android:pivotY="41.5" android:scaleX="0" android:scaleY="0">
+                    <path android:fillColor="@color/sunset" android:pathData="M63.5,27.5c-3,0 -5.4,2.4 -5.4,5.4c0,4 5.4,8.6 5.4,8.6s5.4,-4.6 5.4,-8.6c0,-3 -2.4,-5.4 -5.4,-5.4z" />
+                    <path android:fillColor="@color/lemon" android:pathData="M61.6,32.9a1.9,1.9 0 1,0 3.8,0a1.9,1.9 0 1,0 -3.8,0" />
+                </group>
+            </group>
+            </group>
+            <group android:name="pocket" android:pivotX="54" android:pivotY="70" android:scaleX="0.6" android:scaleY="0.6">
+                <path android:fillColor="@color/sunset" android:pathData="M32,54H76V70Q76,77 70,80L54,86L38,80Q32,77 32,70Z" />
+                <path android:fillColor="#D9542B" android:pathData="M32,54H76V59H32Z" />
+                <path android:strokeColor="@color/sand_100" android:strokeWidth="1.6" android:strokeLineCap="round" android:pathData="M37.0,62.5h3 M42.5,62.5h3 M48.0,62.5h3 M53.5,62.5h3 M59.0,62.5h3 M64.5,62.5h3" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="pocket">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:duration="300"
+                    android:valueFrom="0.6" android:valueTo="1" android:valueType="floatType"
+                    android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:duration="300"
+                    android:valueFrom="0.6" android:valueTo="1" android:valueType="floatType"
+                    android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="globe">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateY" android:duration="480"
+                android:startOffset="240" android:valueFrom="30" android:valueTo="0"
+                android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator" />
+        </aapt:attr>
+    </target>
+    <target android:name="pin">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:duration="300"
+                    android:startOffset="660" android:valueFrom="0" android:valueTo="1"
+                    android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:duration="300"
+                    android:startOffset="660" android:valueFrom="0" android:valueTo="1"
+                    android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

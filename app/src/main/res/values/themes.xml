@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.PocketWorld" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colors -->
+        <item name="colorPrimary">@color/k_primary</item>
+        <item name="colorOnPrimary">@color/k_on_primary</item>
+        <item name="colorPrimaryContainer">@color/k_surface_alt</item>
+        <item name="colorOnPrimaryContainer">@color/k_on_surface</item>
+        <item name="colorSecondary">@color/lemon</item>
+        <item name="colorOnSecondary">@color/petrol_800</item>
+        <item name="colorSecondaryContainer">@color/k_surface_alt</item>
+        <item name="colorOnSecondaryContainer">@color/k_on_surface</item>
+        <item name="colorTertiary">@color/petrol_600</item>
+        <item name="android:colorBackground">@color/k_background</item>
+        <item name="colorSurface">@color/k_surface</item>
+        <item name="colorOnSurface">@color/k_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/k_on_surface_muted</item>
+        <item name="colorSurfaceVariant">@color/k_surface_alt</item>
+        <item name="colorSurfaceContainer">@color/k_surface</item>
+        <item name="colorSurfaceContainerLow">@color/k_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/k_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/k_surface_alt</item>
+        <item name="colorOutline">@color/k_outline</item>
+        <item name="colorOutlineVariant">@color/k_outline</item>
+        <item name="colorError">@color/k_error</item>
+        <item name="colorControlNormal">@color/k_on_surface</item>
+
+        <!-- Transparent system bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_system_bars</item>
+        <item name="android:windowBackground">@color/k_background</item>
+
+        <!-- android:fontFamily in the theme overrides the textAppearance fonts, so it is set in the TextView style -->
+        <item name="android:textViewStyle">@style/Widget.PocketWorld.TextView</item>
+        <item name="editTextStyle">@style/Widget.PocketWorld.EditText</item>
+        <item name="android:editTextStyle">@style/Widget.PocketWorld.EditText</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.PocketWorld.Display</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.PocketWorld.Headline</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.PocketWorld.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.PocketWorld.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.PocketWorld.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.PocketWorld.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PocketWorld.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.PocketWorld.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.PocketWorld.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.PocketWorld.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.PocketWorld.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.PocketWorld.LabelSmall</item>
+
+        <!-- Shapes -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.PocketWorld.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.PocketWorld.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.PocketWorld.Large</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.PocketWorld.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.PocketWorld.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.PocketWorld.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Shape.PocketWorld.Large</item>
+
+        <!-- Components -->
+        <item name="materialCardViewStyle">@style/Widget.PocketWorld.Card</item>
+        <item name="materialButtonStyle">@style/Widget.PocketWorld.Button</item>
+        <item name="chipStyle">@style/Widget.PocketWorld.Chip</item>
+        <item name="textInputStyle">@style/Widget.PocketWorld.TextInput</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PocketWorld.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.PocketWorld.Dialog</item>
+        <item name="snackbarStyle">@style/Widget.PocketWorld.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.PocketWorld.SnackbarText</item>
+        <item name="snackbarButtonStyle">@style/Widget.PocketWorld.SnackbarButton</item>
+        <item name="materialCalendarTheme">@style/ThemeOverlay.PocketWorld.Calendar</item>
+        <item name="materialTimePickerTheme">@style/ThemeOverlay.PocketWorld.TimePicker</item>
+    </style>
+
+    <!-- Splash screen -->
+    <style name="Theme.PocketWorld.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/petrol_800</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_splash</item>
+        <item name="windowSplashScreenAnimationDuration">900</item>
+        <item name="postSplashScreenTheme">@style/Theme.PocketWorld</item>
+    </style>
+
+    <!-- Bottom sheet -->
+    <style name="ThemeOverlay.PocketWorld.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.PocketWorld.BottomSheet</item>
+        <item name="android:navigationBarColor">@color/k_surface</item>
+    </style>
+
+    <style name="Widget.PocketWorld.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/k_surface</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Sheet</item>
+    </style>
+
+    <style name="ThemeOverlay.PocketWorld.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/k_primary</item>
+        <item name="colorSurface">@color/k_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/k_surface</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Shape.PocketWorld.Large</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/PocketWorld.DialogTitle</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.PocketWorld.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.PocketWorld.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.PocketWorld.DialogButton</item>
+    </style>
+
+    <style name="PocketWorld.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">@font/bricolage_700</item>
+        <item name="fontFamily">@font/bricolage_700</item>
+    </style>
+
+    <style name="Widget.PocketWorld.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/k_primary</item>
+    </style>
+
+    <style name="ThemeOverlay.PocketWorld.Calendar" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/k_primary</item>
+        <item name="colorOnPrimary">@color/k_on_primary</item>
+        <item name="colorSurface">@color/k_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/k_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.PocketWorld.TimePicker" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/k_primary</item>
+        <item name="colorOnPrimary">@color/k_on_primary</item>
+        <item name="colorPrimaryContainer">@color/k_surface_alt</item>
+        <item name="colorSurface">@color/k_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/k_surface</item>
+    </style>
+</resources>

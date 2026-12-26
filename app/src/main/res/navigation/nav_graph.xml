@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The start screen is set in MainActivity -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/exploreFragment">
+
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.pocketworld.app.ui.auth.AuthFragment"
+        tools:layout="@layout/fragment_auth">
+        <action
+            android:id="@+id/action_auth_to_explore"
+            app:destination="@id/exploreFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.pocketworld.app.ui.explore.ExploreMapFragment"
+        tools:layout="@layout/fragment_explore">
+        <action
+            android:id="@+id/action_explore_to_detail"
+            app:destination="@id/placeDetailFragment" />
+        <action
+            android:id="@+id/action_explore_to_add"
+            app:destination="@id/addPlaceFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nearbyFragment"
+        android:name="com.pocketworld.app.ui.nearby.NearbyFragment"
+        tools:layout="@layout/fragment_nearby">
+        <action
+            android:id="@+id/action_nearby_to_detail"
+            app:destination="@id/placeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/savedFragment"
+        android:name="com.pocketworld.app.ui.saved.SavedFragment"
+        tools:layout="@layout/fragment_saved">
+        <action
+            android:id="@+id/action_saved_to_detail"
+            app:destination="@id/placeDetailFragment" />
+        <action
+            android:id="@+id/action_saved_to_add"
+            app:destination="@id/addPlaceFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/placeDetailFragment"
+        android:name="com.pocketworld.app.ui.detail.PlaceDetailFragment"
+        tools:layout="@layout/fragment_place_detail">
+        <argument
+            android:name="placeId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_detail_to_add"
+            app:destination="@id/addPlaceFragment" />
+    </fragment>
+
+    <!-- Also used for editing (placeId > 0) -->
+    <fragment
+        android:id="@+id/addPlaceFragment"
+        android:name="com.pocketworld.app.ui.add.AddPlaceFragment"
+        tools:layout="@layout/fragment_add_place">
+        <argument
+            android:name="placeId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <action
+        android:id="@+id/action_global_auth"
+        app:destination="@id/authFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+</navigation>

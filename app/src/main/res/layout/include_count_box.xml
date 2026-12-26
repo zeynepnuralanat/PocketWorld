@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    android:layout_weight="1"
+    android:background="@drawable/bg_count_box"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingVertical="10dp">
+
+    <TextSwitcher
+        android:id="@+id/switcher"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inAnimation="@anim/count_in"
+        android:outAnimation="@anim/count_out">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.PocketWorld.Headline"
+            android:textColor="@color/sand_50" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.PocketWorld.Headline"
+            android:textColor="@color/sand_50" />
+    </TextSwitcher>
+
+    <TextView
+        android:id="@+id/tv_unit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.PocketWorld.LabelSmall"
+        android:textColor="@color/sand_300" />
+</LinearLayout>

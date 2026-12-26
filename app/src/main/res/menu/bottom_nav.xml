@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ids must be the same as in nav_graph.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/exploreFragment"
+        android:icon="@drawable/sel_nav_explore"
+        android:title="@string/nav_explore" />
+    <item
+        android:id="@+id/nearbyFragment"
+        android:icon="@drawable/sel_nav_nearby"
+        android:title="@string/nav_nearby" />
+    <item
+        android:id="@+id/savedFragment"
+        android:icon="@drawable/sel_nav_saved"
+        android:title="@string/nav_saved" />
+</menu>

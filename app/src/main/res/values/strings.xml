@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket World</string>
+    <string name="app_tagline">Şehri yeniden keşfet.</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tümü</string>
+    <string name="cat_cafe">Kafe</string>
+    <string name="cat_work">Çalışma Alanı</string>
+    <string name="cat_food">Yemek</string>
+    <string name="cat_nature">Doğa</string>
+    <string name="cat_history">Tarihi</string>
+    <string name="cat_concert">Konser</string>
+    <string name="cat_exhibition">Sergi</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_explore">Keşfet</string>
+    <string name="nav_nearby">Yakınımda</string>
+    <string name="nav_saved">Kaydedilenler</string>
+
+    <!-- Login / Register -->
+    <string name="auth_login">Giriş yap</string>
+    <string name="auth_register">Kayıt ol</string>
+    <string name="auth_welcome_back">Tekrar hoş geldin</string>
+    <string name="auth_create_account">Aramıza katıl</string>
+    <string name="auth_login_sub">Kaydettiğin mekanlar seni bekliyor.</string>
+    <string name="auth_register_sub">Mekan ekle, yorum yaz, şehri birlikte haritalayalım.</string>
+    <string name="auth_display_name">Ad soyad</string>
+    <string name="auth_username">Kullanıcı adı</string>
+    <string name="auth_password">Şifre</string>
+    <string name="auth_password_again">Şifre (tekrar)</string>
+    <string name="auth_demo_hint">Demo hesapla dene: zeynepnur</string>
+    <string name="auth_err_required">Bu alan boş bırakılamaz</string>
+    <string name="auth_err_username">En az 3 karakter; sadece harf, rakam, _ ve .</string>
+    <string name="auth_err_password">Şifre en az 6 karakter olmalı</string>
+    <string name="auth_err_mismatch">Şifreler eşleşmiyor</string>
+    <string name="auth_err_not_found">Bu kullanıcı adıyla kayıtlı hesap yok</string>
+    <string name="auth_err_wrong_password">Şifre hatalı</string>
+    <string name="auth_err_taken">Bu kullanıcı adı alınmış</string>
+    <string name="auth_welcome_toast">Hoş geldin, %1$s!</string>
+
+    <!-- Explore -->
+    <string name="explore_search_hint">Mekan, etkinlik veya semt ara</string>
+    <string name="explore_my_location">Konumuma git</string>
+    <string name="explore_add_place">Yeni mekan ekle</string>
+    <string name="explore_details">Detaylar</string>
+    <string name="explore_no_results">Bu filtreyle eşleşen yer yok</string>
+    <string name="explore_location_denied">Konum izni olmadan varsayılan olarak Bornova gösteriliyor</string>
+    <string name="explore_location_rationale_title">Konumunu kullanabilir miyiz?</string>
+    <string name="explore_location_rationale">Yakınındaki mekanları ve etkinlikleri haritada gösterebilmek için konumuna ihtiyacımız var. Konumun sadece telefonunda kullanılır.</string>
+    <string name="explore_allow">İzin ver</string>
+    <string name="explore_not_now">Şimdi değil</string>
+    <string name="explore_map_key_missing">Harita görünmüyorsa local.properties dosyasına MAPS_API_KEY ekleyin</string>
+
+    <!-- Nearby -->
+    <string name="nearby_title">Yakınımda</string>
+    <string name="nearby_sort_distance">En yakın</string>
+    <string name="nearby_sort_rating">En yüksek puan</string>
+    <string name="nearby_sort_new">En yeni</string>
+    <string name="nearby_open_only">Şu an açık</string>
+    <string name="nearby_locating">Konum alınıyor…</string>
+    <string name="nearby_empty">Bu filtrelere uyan yer bulunamadı</string>
+
+    <!-- Detail -->
+    <string name="detail_directions">Yol tarifi al</string>
+    <string name="detail_call">Ara</string>
+    <string name="detail_website">Web</string>
+    <string name="detail_share">Paylaş</string>
+    <string name="detail_calendar">Takvime ekle</string>
+    <string name="detail_hours">Çalışma saatleri</string>
+    <string name="detail_address">Adres</string>
+    <string name="detail_about">Hakkında</string>
+    <string name="detail_reviews">Yorumlar</string>
+    <string name="detail_write_review">Yorum yaz</string>
+    <string name="detail_no_reviews">Henüz yorum yok. İlk yorumu sen yaz!</string>
+    <string name="detail_open">Şu an açık</string>
+    <string name="detail_closed">Şu an kapalı</string>
+    <string name="detail_visited">Gittim</string>
+    <string name="detail_mark_visited">Buraya gittim</string>
+    <string name="detail_saved">Kaydedildi</string>
+    <string name="detail_unsaved">Kaydedilenlerden çıkarıldı</string>
+    <string name="detail_event_starts">Başlamasına</string>
+    <string name="detail_event_live">Etkinlik şu an devam ediyor</string>
+    <string name="detail_event_ended">Bu etkinlik sona erdi</string>
+    <string name="detail_days">gün</string>
+    <string name="detail_hours_short">saat</string>
+    <string name="detail_minutes">dk</string>
+    <string name="detail_seconds">sn</string>
+    <string name="detail_added_by">%1$s ekledi</string>
+    <string name="detail_edit">Düzenle</string>
+    <string name="detail_delete_review">Yorumu sil</string>
+
+    <!-- Write a review -->
+    <string name="review_title">Deneyimini paylaş</string>
+    <string name="review_hint">Neler beğendin, neler daha iyi olabilirdi?</string>
+    <string name="review_optional">İsteğe bağlı: sadece yıldız da verebilirsin</string>
+    <string name="review_you">%1$s (sen)</string>
+    <string name="review_submit">Yorumu gönder</string>
+    <string name="review_need_rating">Lütfen 1-5 arası bir puan ver</string>
+    <string name="review_thanks">Yorumun eklendi, teşekkürler!</string>
+    <string-array name="rating_words">
+        <item>Puanını seç</item>
+        <item>Hiç beğenmedim</item>
+        <item>İdare eder</item>
+        <item>Fena değil</item>
+        <item>Çok iyi</item>
+        <item>Bayıldım!</item>
+    </string-array>
+
+    <!-- Add place -->
+    <string name="add_title">Yeni mekan</string>
+    <string name="edit_title">Mekanı düzenle</string>
+    <string name="add_step_location">Konum</string>
+    <string name="add_location_hint">Haritayı kaydırarak pini istediğin noktaya getir</string>
+    <string name="add_use_my_location">Mevcut konumumu kullan</string>
+    <string name="add_photos">Fotoğraflar</string>
+    <string name="add_photo">Fotoğraf ekle</string>
+    <string name="add_photo_camera">Kamerayla çek</string>
+    <string name="add_photo_gallery">Galeriden seç</string>
+    <string name="add_details">Bilgiler</string>
+    <string name="add_name">Mekan adı</string>
+    <string name="add_category">Kategori</string>
+    <string name="add_description">Açıklama</string>
+    <string name="add_address">Adres</string>
+    <string name="add_phone">Telefon (isteğe bağlı)</string>
+    <string name="add_website">Web sitesi (isteğe bağlı)</string>
+    <string name="add_hours">Çalışma saatleri</string>
+    <string name="add_open_time">Açılış</string>
+    <string name="add_close_time">Kapanış</string>
+    <string name="add_all_day">7/24 açık</string>
+    <string name="add_event_switch">Bu bir etkinlik</string>
+    <string name="add_event_date">Etkinlik tarihi ve saati</string>
+    <string name="add_event_pick">Tarih seç</string>
+    <string name="add_save">Kaydet</string>
+    <string name="add_saved">Mekan haritaya eklendi!</string>
+    <string name="add_updated">Değişiklikler kaydedildi</string>
+    <string name="add_err_name">Mekan adı gerekli</string>
+    <string name="add_err_category">Bir kategori seç</string>
+    <string name="add_err_event_date">Etkinlik için tarih seç</string>
+    <string name="add_err_description">Kısa bir açıklama yaz</string>
+    <string name="add_finding_address">Adres bulunuyor…</string>
+    <string name="add_discard_title">Değişiklikler kaybolsun mu?</string>
+    <string name="add_discard_msg">Kaydetmeden çıkarsan girdiğin bilgiler silinecek.</string>
+    <string name="add_discard">Çık</string>
+    <string name="add_keep_editing">Düzenlemeye devam et</string>
+    <string name="add_remove_photo">Fotoğrafı kaldır</string>
+
+    <!-- Saved and Profile -->
+    <string name="profile_member_since">%1$s tarihinden beri üye</string>
+    <string name="profile_saved">Kayıtlı</string>
+    <string name="profile_added">Eklenen</string>
+    <string name="profile_reviews">Yorum</string>
+    <string name="profile_tab_saved">Kaydedilenler</string>
+    <string name="profile_tab_mine">Eklediklerim</string>
+    <string name="profile_offline_note">Kaydettiğin mekanlar internet olmadan da görüntülenebilir</string>
+    <string name="profile_empty_saved">Henüz bir mekan kaydetmedin.\nBeğendiğin yerlerde ♥ simgesine dokun.</string>
+    <string name="profile_empty_mine">Henüz mekan eklemedin.\nHaritadaki + butonuyla ilk yerini ekle.</string>
+    <string name="profile_removed">%1$s kaydedilenlerden çıkarıldı</string>
+    <string name="profile_deleted">%1$s silindi</string>
+    <string name="profile_undo">Geri al</string>
+    <string name="profile_logout">Çıkış yap</string>
+    <string name="profile_logout_confirm">Hesabından çıkış yapmak istediğine emin misin?</string>
+    <string name="profile_theme">Görünüm</string>
+    <string name="profile_theme_light">Açık</string>
+    <string name="profile_theme_dark">Koyu</string>
+    <string name="profile_theme_system">Sistem ayarı</string>
+    <string name="profile_level">Kaşif seviyesi</string>
+    <string name="profile_max_level">En yüksek seviyedesin!</string>
+    <string name="level_1">Yeni Gezgin</string>
+    <string name="level_2">Mahalle Kaşifi</string>
+    <string name="level_3">Şehir Rehberi</string>
+    <string name="level_4">Şehir Efsanesi</string>
+    <string name="profile_delete_title">Mekan silinsin mi?</string>
+
+    <string name="cancel">Vazgeç</string>
+    <string name="ok">Tamam</string>
+    <string name="close">Kapat</string>
+    <string name="back">Geri</string>
+    <string name="save">Kaydet</string>
+    <string name="delete">Sil</string>
+    <string name="edit">Düzenle</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="favorite">Kaydet</string>
+    <string name="settings">Ayarlar</string>
+
+    <!-- Other -->
+    <string name="auth_coordinates">İZMİR · 38.42° K · 27.14° D</string>
+    <string name="profile_label">PROFİL</string>
+    <string name="profile_language">Dil</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_english">English</string>
+    <string name="language_system">Telefonun dili</string>
+    <string name="nearby_events">Etkinlikler</string>
+    <string name="explore_new">Yeni</string>
+    <string name="explore_suggestions">Arama önerileri</string>
+    <string name="no_rating_yet">Henüz puan yok</string>
+    <string name="detail_distance_away">%1$s uzaklıkta</string>
+    <string name="hours_all_day">7/24 açık</string>
+    <string name="time_just_now">az önce</string>
+    <string name="event_live_short">Şu an devam ediyor</string>
+    <string name="event_live_tag">Devam ediyor</string>
+    <string name="event_ended_short">Sona erdi</string>
+    <string name="event_today">Bugün %1$s</string>
+    <string name="event_tomorrow">Yarın %1$s</string>
+    <string name="share_footer">Pocket World şehir rehberinden paylaşıldı.</string>
+    <string name="share_chooser">Mekanı paylaş</string>
+    <string name="no_app_found">Bu işlemi yapabilecek bir uygulama bulunamadı</string>
+    <string name="camera_not_found">Kamera uygulaması bulunamadı</string>
+
+    <plurals name="nearby_count">
+        <item quantity="one">%1$d yer</item>
+        <item quantity="other">%1$d yer</item>
+    </plurals>
+    <plurals name="explore_results">
+        <item quantity="one">%1$d yer bulundu</item>
+        <item quantity="other">%1$d yer bulundu</item>
+    </plurals>
+    <plurals name="detail_reviews_count">
+        <item quantity="one">%1$d yorum</item>
+        <item quantity="other">%1$d yorum</item>
+    </plurals>
+    <plurals name="rating_with_reviews">
+        <item quantity="one">%1$s · %2$d yorum</item>
+        <item quantity="other">%1$s · %2$d yorum</item>
+    </plurals>
+    <plurals name="profile_visits">
+        <item quantity="one">%1$d yer ziyaret edildi</item>
+        <item quantity="other">%1$d yer ziyaret edildi</item>
+    </plurals>
+    <plurals name="profile_next_level">
+        <item quantity="one">Sonraki seviye için %1$d yer daha</item>
+        <item quantity="other">Sonraki seviye için %1$d yer daha</item>
+    </plurals>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%1$d dk önce</item>
+        <item quantity="other">%1$d dk önce</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%1$d sa önce</item>
+        <item quantity="other">%1$d sa önce</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%1$d gün önce</item>
+        <item quantity="other">%1$d gün önce</item>
+    </plurals>
+    <plurals name="time_weeks_ago">
+        <item quantity="one">%1$d hafta önce</item>
+        <item quantity="other">%1$d hafta önce</item>
+    </plurals>
+    <plurals name="event_in_days">
+        <item quantity="one">%1$d gün sonra</item>
+        <item quantity="other">%1$d gün sonra</item>
+    </plurals>
+    <!-- Crash report (debug) -->
+    <string name="crash_title">Uygulama son seferde beklenmedik şekilde kapandı</string>
+    <string name="crash_copy">Kopyala</string>
+    <string name="crash_copied">Kopyalandı</string>
+
+    <!-- Admin and location -->
+    <string name="role_admin">Yönetici</string>
+    <string name="location_unavailable">Konum alınamadı. Telefonun konum ayarının açık olduğundan emin ol.</string>
+    <string name="detail_delete_place">Mekanı sil</string>
+    <string name="detail_delete_place_msg">Bu mekan, fotoğrafları ve yorumlarıyla birlikte kalıcı olarak silinecek: %1$s</string>
+</resources>

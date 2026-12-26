@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light theme colors, the dark ones are in values-night -->
+<resources>
+    <!-- Same in both themes -->
+    <color name="petrol_900">#0B1C20</color>
+    <color name="petrol_800">#10262B</color>
+    <color name="petrol_700">#173A41</color>
+    <color name="petrol_600">#1E4D57</color>
+    <color name="petrol_400">#4D7C84</color>
+    <color name="sunset">#F2683C</color>
+    <color name="sunset_dark">#C94E27</color>
+    <color name="lemon">#F4C542</color>
+    <color name="sand_50">#FBF7F0</color>
+    <color name="sand_100">#F5EFE4</color>
+    <color name="sand_200">#EDE3D2</color>
+    <color name="sand_300">#E0D3BC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="scrim">#99071316</color>
+
+    <color name="k_background">#F5EFE4</color>
+    <color name="k_surface">#FFFBF4</color>
+    <color name="k_surface_alt">#EDE3D2</color>
+    <color name="k_on_surface">#10262B</color>
+    <color name="k_on_surface_muted">#5E6F70</color>
+    <color name="k_outline">#DCCFB9</color>
+    <color name="k_primary">#F2683C</color>
+    <color name="k_on_primary">#FFFFFF</color>
+    <color name="k_ink">#10262B</color>
+    <color name="k_on_ink">#F5EFE4</color>
+    <color name="k_success">#2E8B57</color>
+    <color name="k_error">#C2352B</color>
+    <color name="k_star">#F2A93B</color>
+
+    <!-- Categories -->
+    <color name="cat_cafe">#C8613D</color>
+    <color name="cat_work">#2C7A7F</color>
+    <color name="cat_concert">#C0396B</color>
+    <color name="cat_exhibition">#3D5BA6</color>
+    <color name="cat_food">#D99418</color>
+    <color name="cat_nature">#4E8A3E</color>
+    <color name="cat_history">#8A623E</color>
+    <!-- Shown while the map is loading -->
+    <color name="k_map_base">#EFE6D6</color>
+</resources>

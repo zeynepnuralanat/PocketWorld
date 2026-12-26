@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="light_system_bars">true</bool>
+
+    <!-- Text styles -->
+    <style name="TextAppearance.PocketWorld.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/bricolage_800</item>
+        <item name="fontFamily">@font/bricolage_800</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:letterSpacing">-0.03</item>
+        <item name="android:lineSpacingMultiplier">0.95</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/bricolage_800</item>
+        <item name="fontFamily">@font/bricolage_800</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/bricolage_700</item>
+        <item name="fontFamily">@font/bricolage_700</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/bricolage_700</item>
+        <item name="fontFamily">@font/bricolage_700</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/bricolage_700</item>
+        <item name="fontFamily">@font/bricolage_700</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/instrument_700</item>
+        <item name="fontFamily">@font/instrument_700</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/instrument_400</item>
+        <item name="fontFamily">@font/instrument_400</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/instrument_400</item>
+        <item name="fontFamily">@font/instrument_400</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/instrument_400</item>
+        <item name="fontFamily">@font/instrument_400</item>
+        <item name="android:textSize">12.5sp</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/instrument_600</item>
+        <item name="fontFamily">@font/instrument_600</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/instrument_600</item>
+        <item name="fontFamily">@font/instrument_600</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="TextAppearance.PocketWorld.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/instrument_700</item>
+        <item name="fontFamily">@font/instrument_700</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <!-- Big numbers -->
+    <style name="TextAppearance.PocketWorld.Number" parent="TextAppearance.PocketWorld.Headline">
+        <item name="android:textSize">44sp</item>
+        <item name="android:letterSpacing">-0.04</item>
+    </style>
+
+    <style name="Widget.PocketWorld.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.BodyMedium</item>
+    </style>
+    <style name="Widget.PocketWorld.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.BodyLarge</item>
+    </style>
+
+    <!-- Shapes -->
+    <style name="Shape.PocketWorld.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Shape.PocketWorld.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+    <style name="Shape.PocketWorld.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+    <style name="Shape.PocketWorld.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">32dp</item>
+        <item name="cornerSizeTopRight">32dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="Shape.PocketWorld.Ticket" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">8dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+    </style>
+    <style name="Shape.PocketWorld.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Components -->
+    <style name="Widget.PocketWorld.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/k_surface</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/k_outline</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+        <item name="cardPreventCornerOverlap">false</item>
+    </style>
+
+    <style name="Widget.PocketWorld.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/k_primary</item>
+        <item name="android:textColor">@color/k_on_primary</item>
+        <item name="iconTint">@color/k_on_primary</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelLarge</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Widget.PocketWorld.Button.Ink" parent="Widget.PocketWorld.Button">
+        <item name="backgroundTint">@color/k_ink</item>
+        <item name="android:textColor">@color/k_on_ink</item>
+        <item name="iconTint">@color/k_on_ink</item>
+    </style>
+    <style name="Widget.PocketWorld.Button.Soft" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/k_surface_alt</item>
+        <item name="android:textColor">@color/k_on_surface</item>
+        <item name="iconTint">@color/k_on_surface</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelLarge</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Widget.PocketWorld.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/k_on_surface</item>
+        <item name="iconTint">@color/k_on_surface</item>
+        <item name="strokeColor">@color/k_outline</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelLarge</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Widget.PocketWorld.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/k_primary</item>
+        <item name="iconTint">@color/k_primary</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelLarge</item>
+    </style>
+    <style name="Widget.PocketWorld.Button.Action" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
+        <item name="backgroundTint">@color/k_surface_alt</item>
+        <item name="iconTint">@color/k_on_surface</item>
+        <item name="iconSize">22dp</item>
+        <item name="android:minWidth">56dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+    </style>
+
+    <!-- Icon-only button, no inset so the icon is centered -->
+    <style name="Widget.PocketWorld.IconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="android:padding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="iconPadding">0dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:gravity">center</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Circle</item>
+    </style>
+    <style name="Widget.PocketWorld.IconButton.Filled" parent="Widget.Material3.Button.IconButton.Filled">
+        <item name="android:padding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="iconPadding">0dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:gravity">center</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Circle</item>
+    </style>
+
+    <!-- Icon above the text -->
+    <style name="Widget.PocketWorld.Button.Tile" parent="Widget.PocketWorld.Button.Soft">
+        <item name="android:minHeight">0dp</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingBottom">13dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelMedium</item>
+        <item name="iconGravity">top</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconSize">22dp</item>
+    </style>
+
+    <style name="Widget.PocketWorld.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipIconTint">@color/chip_text</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipIconSize">18dp</item>
+        <item name="chipIconVisible">true</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelMedium</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Circle</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+    <style name="Widget.PocketWorld.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxBackgroundColor">@color/k_surface</item>
+        <item name="hintTextColor">@color/k_primary</item>
+        <item name="startIconTint">@color/k_on_surface_muted</item>
+        <item name="endIconTint">@color/k_on_surface_muted</item>
+    </style>
+
+    <style name="Widget.PocketWorld.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/k_ink</item>
+        <item name="shapeAppearance">@style/Shape.PocketWorld.Medium</item>
+    </style>
+    <style name="Widget.PocketWorld.SnackbarText" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textColor">@color/k_on_ink</item>
+        <item name="android:fontFamily">@font/instrument_500</item>
+    </style>
+    <style name="Widget.PocketWorld.SnackbarButton" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:textColor">@color/lemon</item>
+    </style>
+
+    <!-- Small tag (OPEN, EVENT) -->
+    <style name="PocketWorld.Tag" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelSmall</item>
+        <item name="android:background">@drawable/bg_tag</item>
+    </style>
+
+    <style name="PocketWorld.SectionTitle" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.TitleLarge</item>
+        <item name="android:textColor">@color/k_on_surface</item>
+    </style>
+
+    <style name="PocketWorld.Overline" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/TextAppearance.PocketWorld.LabelSmall</item>
+        <item name="android:textColor">@color/k_on_surface_muted</item>
+    </style>
+
+    <style name="Widget.PocketWorld.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/k_surface</item>
+        <item name="itemIconTint">@color/bottom_nav_item</item>
+        <item name="itemTextColor">@color/bottom_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.PocketWorld.BottomNav.Indicator</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.PocketWorld.LabelMedium</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.PocketWorld.LabelMedium</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="Widget.PocketWorld.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/lemon</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">34dp</item>
+    </style>
+
+    <style name="Widget.PocketWorld.Tabs" parent="Widget.Material3.TabLayout">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="tabIndicatorColor">@color/k_primary</item>
+        <item name="tabIndicatorFullWidth">false</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabSelectedTextColor">@color/k_on_surface</item>
+        <item name="tabTextColor">@color/k_on_surface_muted</item>
+        <item name="tabTextAppearance">@style/TextAppearance.PocketWorld.TitleSmall</item>
+        <item name="tabRippleColor">@android:color/transparent</item>
+    </style>
+</resources>

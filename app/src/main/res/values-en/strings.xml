@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket World</string>
+    <string name="app_tagline">Rediscover the city.</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_cafe">Cafe</string>
+    <string name="cat_work">Workspace</string>
+    <string name="cat_food">Food</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_history">Historic</string>
+    <string name="cat_concert">Concert</string>
+    <string name="cat_exhibition">Exhibition</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="nav_saved">Saved</string>
+
+    <!-- Login / Register -->
+    <string name="auth_login">Log in</string>
+    <string name="auth_register">Sign up</string>
+    <string name="auth_welcome_back">Welcome back</string>
+    <string name="auth_create_account">Join us</string>
+    <string name="auth_login_sub">Your saved places are waiting for you.</string>
+    <string name="auth_register_sub">Add places, write reviews, let\'s map the city together.</string>
+    <string name="auth_display_name">Full name</string>
+    <string name="auth_username">Username</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_password_again">Password (again)</string>
+    <string name="auth_demo_hint">Try the demo account: zeynepnur</string>
+    <string name="auth_err_required">This field cannot be empty</string>
+    <string name="auth_err_username">At least 3 characters; only letters, digits, _ and .</string>
+    <string name="auth_err_password">Password must be at least 6 characters</string>
+    <string name="auth_err_mismatch">Passwords do not match</string>
+    <string name="auth_err_not_found">No account with this username</string>
+    <string name="auth_err_wrong_password">Wrong password</string>
+    <string name="auth_err_taken">This username is taken</string>
+    <string name="auth_welcome_toast">Welcome, %1$s!</string>
+    <string name="auth_coordinates">İZMİR · 38.42° N · 27.14° E</string>
+
+    <!-- Explore -->
+    <string name="explore_search_hint">Search places, events or neighborhoods</string>
+    <string name="explore_my_location">Go to my location</string>
+    <string name="explore_add_place">Add a new place</string>
+    <string name="explore_details">Details</string>
+    <string name="explore_no_results">No places match this filter</string>
+    <string name="explore_location_denied">Without location permission, Bornova is shown by default</string>
+    <string name="explore_location_rationale_title">Can we use your location?</string>
+    <string name="explore_location_rationale">We need your location to show places and events near you on the map. Your location is only used on your phone.</string>
+    <string name="explore_allow">Allow</string>
+    <string name="explore_not_now">Not now</string>
+    <string name="explore_map_key_missing">If the map is not visible, add MAPS_API_KEY to the local.properties file</string>
+    <string name="explore_new">New</string>
+    <string name="explore_suggestions">Search suggestions</string>
+
+    <!-- Nearby -->
+    <string name="nearby_title">Nearby</string>
+    <string name="nearby_sort_distance">Closest</string>
+    <string name="nearby_sort_rating">Top rated</string>
+    <string name="nearby_sort_new">Newest</string>
+    <string name="nearby_open_only">Open now</string>
+    <string name="nearby_events">Events</string>
+    <string name="nearby_locating">Getting location…</string>
+    <string name="nearby_empty">No places match these filters</string>
+
+    <!-- Detail -->
+    <string name="detail_directions">Get directions</string>
+    <string name="detail_call">Call</string>
+    <string name="detail_website">Web</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_calendar">Add to calendar</string>
+    <string name="detail_hours">Opening hours</string>
+    <string name="detail_address">Address</string>
+    <string name="detail_about">About</string>
+    <string name="detail_reviews">Reviews</string>
+    <string name="detail_write_review">Write a review</string>
+    <string name="detail_no_reviews">No reviews yet. Be the first to write one!</string>
+    <string name="detail_open">Open now</string>
+    <string name="detail_closed">Closed now</string>
+    <string name="detail_visited">Been here</string>
+    <string name="detail_mark_visited">I\'ve been here</string>
+    <string name="detail_saved">Saved</string>
+    <string name="detail_unsaved">Removed from saved</string>
+    <string name="detail_event_starts">Starts in</string>
+    <string name="detail_event_live">The event is happening now</string>
+    <string name="detail_event_ended">This event has ended</string>
+    <string name="detail_days">days</string>
+    <string name="detail_hours_short">hrs</string>
+    <string name="detail_minutes">min</string>
+    <string name="detail_seconds">sec</string>
+    <string name="detail_added_by">Added by %1$s</string>
+    <string name="detail_edit">Edit</string>
+    <string name="detail_delete_review">Delete review</string>
+    <string name="detail_distance_away">%1$s away</string>
+
+    <!-- Write a review -->
+    <string name="review_title">Share your experience</string>
+    <string name="review_hint">What did you like, what could be better?</string>
+    <string name="review_optional">Optional: you can also just give stars</string>
+    <string name="review_you">%1$s (you)</string>
+    <string name="review_submit">Submit review</string>
+    <string name="review_need_rating">Please give a rating from 1 to 5</string>
+    <string name="review_thanks">Your review was added, thank you!</string>
+    <string-array name="rating_words">
+        <item>Pick your rating</item>
+        <item>Didn\'t like it at all</item>
+        <item>So-so</item>
+        <item>Not bad</item>
+        <item>Very good</item>
+        <item>Loved it!</item>
+    </string-array>
+
+    <!-- Add place -->
+    <string name="add_title">New place</string>
+    <string name="edit_title">Edit place</string>
+    <string name="add_step_location">Location</string>
+    <string name="add_location_hint">Move the map to bring the pin to the right spot</string>
+    <string name="add_use_my_location">Use my current location</string>
+    <string name="add_photos">Photos</string>
+    <string name="add_photo">Add photo</string>
+    <string name="add_photo_camera">Take a photo</string>
+    <string name="add_photo_gallery">Choose from gallery</string>
+    <string name="add_details">Details</string>
+    <string name="add_name">Place name</string>
+    <string name="add_category">Category</string>
+    <string name="add_description">Description</string>
+    <string name="add_address">Address</string>
+    <string name="add_phone">Phone (optional)</string>
+    <string name="add_website">Website (optional)</string>
+    <string name="add_hours">Opening hours</string>
+    <string name="add_open_time">Opens</string>
+    <string name="add_close_time">Closes</string>
+    <string name="add_all_day">Open 24/7</string>
+    <string name="add_event_switch">This is an event</string>
+    <string name="add_event_date">Event date and time</string>
+    <string name="add_event_pick">Pick a date</string>
+    <string name="add_save">Save</string>
+    <string name="add_saved">Place added to the map!</string>
+    <string name="add_updated">Changes saved</string>
+    <string name="add_err_name">Place name is required</string>
+    <string name="add_err_category">Pick a category</string>
+    <string name="add_err_event_date">Pick a date for the event</string>
+    <string name="add_err_description">Write a short description</string>
+    <string name="add_finding_address">Finding address…</string>
+    <string name="add_discard_title">Discard changes?</string>
+    <string name="add_discard_msg">If you leave without saving, the information you entered will be lost.</string>
+    <string name="add_discard">Leave</string>
+    <string name="add_keep_editing">Keep editing</string>
+    <string name="add_remove_photo">Remove photo</string>
+
+    <!-- Saved and Profile -->
+    <string name="profile_label">PROFILE</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_saved">Saved</string>
+    <string name="profile_added">Added</string>
+    <string name="profile_reviews">Reviews</string>
+    <string name="profile_tab_saved">Saved</string>
+    <string name="profile_tab_mine">My places</string>
+    <string name="profile_offline_note">Your saved places can be viewed without internet</string>
+    <string name="profile_empty_saved">You haven\'t saved any places yet.\nTap the ♥ icon on places you like.</string>
+    <string name="profile_empty_mine">You haven\'t added any places yet.\nAdd your first one with the + button on the map.</string>
+    <string name="profile_removed">%1$s removed from saved</string>
+    <string name="profile_deleted">%1$s deleted</string>
+    <string name="profile_undo">Undo</string>
+    <string name="profile_logout">Log out</string>
+    <string name="profile_logout_confirm">Are you sure you want to log out?</string>
+    <string name="profile_theme">Appearance</string>
+    <string name="profile_theme_light">Light</string>
+    <string name="profile_theme_dark">Dark</string>
+    <string name="profile_theme_system">System default</string>
+    <string name="profile_language">Language</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_english">English</string>
+    <string name="language_system">Phone language</string>
+    <string name="profile_level">Explorer level</string>
+    <string name="profile_max_level">You are at the highest level!</string>
+    <string name="level_1">New Traveler</string>
+    <string name="level_2">Neighborhood Explorer</string>
+    <string name="level_3">City Guide</string>
+    <string name="level_4">City Legend</string>
+    <string name="profile_delete_title">Delete this place?</string>
+
+    <!-- Common -->
+    <string name="no_rating_yet">No ratings yet</string>
+    <string name="hours_all_day">Open 24/7</string>
+    <string name="time_just_now">just now</string>
+    <string name="event_live_short">Happening now</string>
+    <string name="event_live_tag">Live now</string>
+    <string name="event_ended_short">Ended</string>
+    <string name="event_today">Today %1$s</string>
+    <string name="event_tomorrow">Tomorrow %1$s</string>
+    <string name="share_footer">Shared from the Pocket World city guide.</string>
+    <string name="share_chooser">Share place</string>
+    <string name="no_app_found">No app found to do this</string>
+    <string name="camera_not_found">No camera app found</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="retry">Try again</string>
+    <string name="favorite">Save</string>
+    <string name="settings">Settings</string>
+
+    <plurals name="nearby_count">
+        <item quantity="one">%1$d place</item>
+        <item quantity="other">%1$d places</item>
+    </plurals>
+    <plurals name="explore_results">
+        <item quantity="one">%1$d place found</item>
+        <item quantity="other">%1$d places found</item>
+    </plurals>
+    <plurals name="detail_reviews_count">
+        <item quantity="one">%1$d review</item>
+        <item quantity="other">%1$d reviews</item>
+    </plurals>
+    <plurals name="rating_with_reviews">
+        <item quantity="one">%1$s · %2$d review</item>
+        <item quantity="other">%1$s · %2$d reviews</item>
+    </plurals>
+    <plurals name="profile_visits">
+        <item quantity="one">%1$d place visited</item>
+        <item quantity="other">%1$d places visited</item>
+    </plurals>
+    <plurals name="profile_next_level">
+        <item quantity="one">%1$d more place for the next level</item>
+        <item quantity="other">%1$d more places for the next level</item>
+    </plurals>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+    <plurals name="time_weeks_ago">
+        <item quantity="one">%1$d week ago</item>
+        <item quantity="other">%1$d weeks ago</item>
+    </plurals>
+    <plurals name="event_in_days">
+        <item quantity="one">in %1$d day</item>
+        <item quantity="other">in %1$d days</item>
+    </plurals>
+    <!-- Crash report (debug) -->
+    <string name="crash_title">The app closed unexpectedly last time</string>
+    <string name="crash_copy">Copy</string>
+    <string name="crash_copied">Copied</string>
+
+    <!-- Admin and location -->
+    <string name="role_admin">Admin</string>
+    <string name="location_unavailable">Could not get your location. Make sure location is turned on.</string>
+    <string name="detail_delete_place">Delete place</string>
+    <string name="detail_delete_place_msg">This place will be permanently deleted together with its photos and reviews: %1$s</string>
+</resources>
